@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--
+  Title: home page 
+  Author: Virendra KP 
+  Author email: 300291@students.gmail.com
+  Version control information: V1.0
+  Copyright and license information:©️ Murray TAFE All rights reserved 2025
+ -->
+
+
+    <meta charset="UTF-8">
+    <title>test2 - Murray TAFE Staff Website</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- <link rel="stylesheet" href="js/script.js"> -->
+
+    <!-- Link to Google Rubik font -->
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Rubik&display=swap" rel="stylesheet" /> -->
+
+</head>
+<button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="home.html">Home</a>
+            <h1>Welcome to My Profile</h1>
+            <div>
+                <a href="resume.html">Resume</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+
+    </header>
+
+    <main>
+        <section>
+            <div id="resume">
+                <h2><a href="resume.html">RESUME</a></h2>
+            </div>
+            <div id="contact">
+                <h2><a href="contact.html">CONTACT</a></h2>
+            </div>
+        </section>
+
+        <div id="join">Join us...</div>
+        <p id="text">Thank you for considering a career with MurrayTAFE.
+            As a dynamic educational community, MurrayTAFE is dedicated to
+            delivering vocational education and training to the people
+            of Loddon Mallee North and beyond.
+            In a rapidly evolving tertiary landscape, our
+            commitment is to continue offering relevant and impactful
+            education that meets the needs of the communities we serve.</p>
+        <!-- <p>Lorem ipsum dolor sit amet consecteturbr <br>
+            adipisicing elit. Ratione architecto reprehenderit <br>
+            molestias voluptatibus cupiditate sequi? Praesentium <br>
+            tenetur hic velit sed beatae repudiandae
+            <br><br>obcaecati, nobis sunt vitae quia vel unde quasi?
+        </p> -->
+    </main>
+    <footer>
+        <p>&nbsp; &nbsp; &copy; 2025 Murray TAFE. All rights reserved 2025</p>
+    </footer>
+
+    <!-- (*_*) VK. PRAJAPATI (*_*) -->
+</body>
+
+<script>// Apply saved theme on page load
+    if (localStorage.getItem('theme') === 'dark') {
+        document.body.classList.add('dark-mode');
+    }
+
+    // Toggle theme and save preference
+    function toggleDarkMode() {
+        document.body.classList.toggle('dark-mode');
+        const isDark = document.body.classList.contains('dark-mode');
+        localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    }
+</script>
+
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--
+  Title: Resume page 
+  Author: Virendra KP 
+  Author email: 300291@students.gmail.com
+  Version control information: V1.0
+  Copyright and license information:©️ Murray TAFE All rights reserved 2025
+ -->
+
+    <meta charset="UTF-8">
+    <title>Resume - Murray TAFE Staff Website</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+<body>
+    <header>
+        <nav>
+            <a href="home.html">Home</a>
+            <h1>Resume</h1>
+            <div>
+                <a href="resume.html">Resume</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Personal Details</h2>
+        <p>Name: Gopal Prajapati <br>Email:
+            <a href="#Gopla.praj@example.com"> Gopla.praj@example.com </a>
+        </p>
+
+        <h2>Education</h2>
+        <ul>
+            <li>Cert III in Information Technology, SuniTAFE </li>
+            <li>YEAR 12 - Mildura Senior College | 2021</li>
+            <li>Certificate ll in Engineering </li>
+            <li>Bachelor of Information Technology, SuniTAFE University</li>
+        </ul>
+
+        <h2>Work Experience (Last 5 years) </h2>
+        <ul>
+            <li> COLES SUPERMARKET _ Mildura 2023 _ present</li>
+            <li>ICT Support Officer, Murray TAFE (2021 _ Present)</li>
+            <li>Technical Assistant, ABC Tech (2018 _ 2021)</li>
+        </ul>
+
+
+        <h2>Key Skills</h2>
+        <ul>
+            <li>HTML, CSS</li>
+            <li>Technical Troubleshooting</li>
+            <li>Web Accessibility Standards</li>
+        </ul>
+
+        <h2>Key Attributes</h2>
+        <ul>
+            <li>Detail-oriented</li>
+            <li>Strong communication skills</li>
+            <li>Team player</li>
+        </ul>
+        <br><br>
+    </main>
+
+    <footer>
+        <p> &nbsp; &nbsp; &copy; 2025 Murray TAFE. All rights reserved 2025 </p>
+    </footer>
+</body>
+
+   <script>// Apply saved theme on page load
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-mode');
+        }
+
+        // Toggle theme and save preference
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+            const isDark = document.body.classList.contains('dark-mode');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        }
+    </script>
+
+</html>
